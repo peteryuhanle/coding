@@ -14,4 +14,4 @@ def box(text: str) -> str:
 
 if __name__ == "__main__":
     print(box(hello()))
-    print("今天是学习 Git 的一天，继续保持！🚀")
+    print("今天是学习 Git 的一天，继续保持11！🚀")
